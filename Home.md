@@ -1,5 +1,5 @@
 Welcome to the nla wiki!
-``````
+```code block```
 # header 1
     code block
 
